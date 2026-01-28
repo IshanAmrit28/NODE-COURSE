@@ -1,0 +1,24 @@
+<%- include('partials/head')%>
+</head>
+  <body class="bg-gray-100 font-sans antialiased">
+    <!-- Navbar -->
+     <%- include('partials/nav') %>
+    <main
+      class="container mx-auto bg-white shadow-lg rounded-lg p-8 mt-10 max-w-xl"
+    >
+      <h2 class="text-5xl text-gray-800 font-bold text-center mb-6">
+        hello welcome to airbnb
+      </h2>
+
+      <ul class="space-y-4">
+        <% registeredHouse.forEach(home=>{ %>
+        <li
+          class="p-5 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition bg-gray-50 text-gray-700 font-medium"
+        >
+          <%= home.houseName %>
+        </li>
+        <% }) %>
+      </ul>
+    </main>
+  </body>
+</html>
